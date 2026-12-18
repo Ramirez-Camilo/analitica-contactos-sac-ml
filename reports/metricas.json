@@ -1,0 +1,160 @@
+{
+  "kpis": {
+    "periodo": "2026-11-01 a 2026-11-30",
+    "total_interacciones": 26856,
+    "resueltas_en_bot_%": 39.9,
+    "total_inconformidades": 229,
+    "inconformidades_%_interacciones": 0.85,
+    "causa_raiz_principal": "Q_Faltante_SinStock (100 casos)",
+    "canal_mayor_incidencia": "WHATSAPP",
+    "homologadas_%": 99.67
+  },
+  "kpis_entrega": [
+    {
+      "indicador": "% Demora en entrega",
+      "casos": 34,
+      "pedidos_web": 14118,
+      "valor_%": 0.241,
+      "meta_%": 0.5,
+      "cumple": true
+    },
+    {
+      "indicador": "% Error en despacho",
+      "casos": 22,
+      "pedidos_web": 14118,
+      "valor_%": 0.156,
+      "meta_%": 0.06,
+      "cumple": false
+    },
+    {
+      "indicador": "% Faltante sin stock",
+      "casos": 100,
+      "pedidos_web": 14118,
+      "valor_%": 0.708,
+      "meta_%": 0.15,
+      "cumple": false
+    }
+  ],
+  "pronostico_backtest": [
+    {
+      "mes_evaluado": "2026-11",
+      "modelo": "Gradient Boosting",
+      "WAPE_%": 35.6,
+      "error_total_mes_%": -35.6
+    },
+    {
+      "mes_evaluado": "2026-11",
+      "modelo": "Ingenuo semanal",
+      "WAPE_%": 68.6,
+      "error_total_mes_%": -68.6
+    },
+    {
+      "mes_evaluado": "2026-11",
+      "modelo": "Estacional anual",
+      "WAPE_%": 42.0,
+      "error_total_mes_%": -42.0
+    },
+    {
+      "mes_evaluado": "2026-10",
+      "modelo": "Gradient Boosting",
+      "WAPE_%": 18.0,
+      "error_total_mes_%": -17.4
+    },
+    {
+      "mes_evaluado": "2026-10",
+      "modelo": "Ingenuo semanal",
+      "WAPE_%": 33.2,
+      "error_total_mes_%": -17.6
+    },
+    {
+      "mes_evaluado": "2026-10",
+      "modelo": "Estacional anual",
+      "WAPE_%": 23.5,
+      "error_total_mes_%": -18.2
+    },
+    {
+      "mes_evaluado": "2026-09",
+      "modelo": "Gradient Boosting",
+      "WAPE_%": 26.7,
+      "error_total_mes_%": -26.7
+    },
+    {
+      "mes_evaluado": "2026-09",
+      "modelo": "Ingenuo semanal",
+      "WAPE_%": 26.5,
+      "error_total_mes_%": -26.5
+    },
+    {
+      "mes_evaluado": "2026-09",
+      "modelo": "Estacional anual",
+      "WAPE_%": 17.8,
+      "error_total_mes_%": -12.5
+    },
+    {
+      "mes_evaluado": "2025-11",
+      "modelo": "Gradient Boosting",
+      "WAPE_%": 33.3,
+      "error_total_mes_%": 20.6
+    },
+    {
+      "mes_evaluado": "2025-11",
+      "modelo": "Ingenuo semanal",
+      "WAPE_%": 60.2,
+      "error_total_mes_%": -60.2
+    },
+    {
+      "mes_evaluado": "2025-11",
+      "modelo": "Estacional anual",
+      "WAPE_%": 56.8,
+      "error_total_mes_%": 31.5
+    }
+  ],
+  "pronostico_wape_promedio": {
+    "Gradient Boosting": 28.4,
+    "Estacional anual": 35.0,
+    "Ingenuo semanal": 47.1
+  },
+  "pronostico_pedidos_mes_siguiente": 6583,
+  "interacciones_esperadas": {
+    "LLAMADAS": 14.0,
+    "OCT8NE": 5958.0,
+    "REDES": 38.0,
+    "WHATSAPP": 5608.0,
+    "ZENDESK": 904.0
+  },
+  "inconformidades_esperadas": {
+    "Inconformidad_Entrega": 79.0,
+    "Inconformidad_Producto": 3.0,
+    "Inconformidad_Resolucion": 18.0,
+    "Inconformidad_Servicio": 7.0
+  },
+  "riesgo_bot": {
+    "riesgo_inconformidad": {
+      "ROC_AUC": 0.948,
+      "PR_AUC": 0.087,
+      "ROC_AUC_regla_bot_sac": 0.896,
+      "tasa_base_%": 0.75,
+      "tasa_top10%_%": 6.58,
+      "lift": 8.8,
+      "captura_top10%_%": 88.7
+    },
+    "necesita_asesor": {
+      "ROC_AUC": 0.856,
+      "PR_AUC": 0.887,
+      "ROC_AUC_regla_bot_sac": 0.561,
+      "tasa_base_%": 56.67,
+      "tasa_top10%_%": 99.31,
+      "lift": 1.8,
+      "captura_top10%_%": 17.9
+    }
+  },
+  "homologacion_validacion": {
+    "ejemplos": 347,
+    "clases": 11,
+    "folds": 3,
+    "accuracy": 0.965,
+    "f1_macro": 0.945,
+    "cobertura_confianza_alta_%": 85.6,
+    "accuracy_confianza_alta": 0.99
+  }
+}

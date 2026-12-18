@@ -1,0 +1,10 @@
+﻿Canal,Etiqueta_Seleccionada,Estado_Homologacion,casos,Nivel_1_sugerido,confianza,Ruta_oficial_sugerida,similitud_ruta,accion
+ZENDESK,DERECHO DE PETICION,No homologada,29,SI,0.402,(sin ruta parecida: definir en el maestro),0.179,Revisión manual
+ZENDESK,SOLICITUD DE INFORMACIÓN|Cambio de direccion,Parcial,16,SI,0.936,SI|Cambio_Direccion,0.65,Validar y agregar al maestro
+ZENDESK,SOLICITUD DE INFORMACIÓN|Otros,Parcial,11,SI,0.884,(sin ruta parecida: definir en el maestro),0.187,Validar y agregar al maestro
+ZENDESK,SOLICITUD DE INFORMACIÓN|ADDI - SISTECRÉDITO,Parcial,7,SI,0.916,SI|CANC|Addi-sistecredito,0.652,Validar y agregar al maestro
+ZENDESK,INCONFORMIDAD PRODUCTO|Producto vs foto|Color,Parcial,7,INC_PROD,0.952,INC_PROD|Q_Prod_vs_Foto|Color|Coleccion,0.51,Validar y agregar al maestro
+ZENDESK,SOLICITUD DE INFORMACIÓN|PEDIDOS WEB,Parcial,6,SI,0.967,SI|CANC|Pedidos_web,0.495,Validar y agregar al maestro
+ZENDESK,INCONFORMIDAD ENTREGA|Faltante sin stock,Parcial,6,INC_ENT,0.851,INC_ENT|Q_Faltante_SinStock,0.605,Validar y agregar al maestro
+WHATSAPP,Cliente_B2B,No homologada,4,AC,0.507,AC|Cliente_B2B,0.945,Revisión manual
+ZENDESK,SOLICITUD DE INFORMACIÓN|ADDI - SISTECRÉDITO|Web,Parcial,2,SI,0.937,SI|CANC|Addi-sistecredito,0.623,Validar y agregar al maestro
